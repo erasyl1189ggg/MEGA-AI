@@ -1,0 +1,229 @@
+
+/* =================================
+   MEGA AI — PREMIUM DESIGN
+================================= */
+
+:root {
+    --bg: #080810;
+    --panel: #11111d;
+    --panel-light: #181827;
+    --purple: #9155ff;
+    --blue: #536dfe;
+    --text: #ffffff;
+    --muted: #9999ad;
+    --border: rgba(255,255,255,0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    height: 82px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8,8,16,0.88);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+.logo i {
+    color: #5d8cff;
+    font-style: normal;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav a {
+    font-size: 13px;
+    color: #b8b8c9;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: white;
+}
+
+.header-btn {
+    padding: 12px 23px;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #8249ff, #536dfe);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 700px;
+    padding: 100px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 620px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.final-cta h2 span {
+    background: linear-gradient(110deg, #a66bff, #658aff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* GENERATOR */
+
+.generator-panel {
+    max-width: 850px;
+    margin: auto;
+    background: rgba(20,20,34,0.95);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.generator-form {
+    padding: 32px;
+}
+
+.generator-form textarea {
+    width: 100%;
+    height: 135px;
+    resize: vertical;
+    padding: 17px;
+    border-radius: 12px;
+    background: #0c0c17;
+    border: 1px solid var(--border);
+    outline: none;
+    color: white;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* FEATURES */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    padding: 32px 26px;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #151523, #0e0e19);
+}
+
+/* PRICING */
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.price-card {
+    padding: 35px 27px;
+    border-radius: 19px;
+    border: 1px solid var(--border);
+    background: linear-gradient(145deg, #171725, #10101b);
+}
+
+/* FOOTER */
+
+.footer {
+    min-height: 100px;
+    padding: 25px 9%;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .nav {
+        display: none;
+    }
+
+    .hero {
+        padding: 85px 7% 65px;
+        flex-direction: column;
+    }
+
+    .features-grid,
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+}
+

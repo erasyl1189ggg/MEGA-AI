@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEGA AI — Create Your Future</title>
+    <meta name="description" content="MEGA AI — жасанды интеллект арқылы видео жасау сайты.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">MEGA<span>AI</span>.</a>
+    <nav class="nav">
+        <a href="#home">Басты бет</a>
+        <a href="#generator">Видео жасау</a>
+        <a href="#features">Мүмкіндіктер</a>
+        <a href="#pricing">Тарифтер</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <h1>Сенің идеяң.<br>Біздің AI.</h1>
+    <p>Мәтіннен немесе фотодан ерекше видеолар жаса!</p>
+    <a href="#generator">Видео жасау</a>
+</section>
+
+<section id="generator">
+    <h2>Видео жасау</h2>
+    <textarea id="prompt" placeholder="Видео сипаттамасын жаз..."></textarea>
+
+    <input type="file" id="photo" accept="image/*">
+
+    <label>Ұзақтығы</label>
+    <select id="duration">
+        <option value="5">5 секунд</option>
+        <option value="10">10 секунд</option>
+        <option value="15">15 секунд</option>
+        <option value="20">20 секунд</option>
+    </select>
+
+    <label>Дауыс тілі</label>
+    <select id="language">
+        <option value="kk">Қазақша</option>
+        <option value="ru">Орысша</option>
+        <option value="en">English</option>
+    </select>
+
+    <label>Дауыс</label>
+    <select id="voice">
+        <option value="female">Әйел</option>
+        <option value="male">Ер адам</option>
+    </select>
+
+    <button id="generateBtn">Видео генерациялау</button>
+    <div id="status"></div>
+    <div id="result"></div>
+</section>
+
+<section id="features">
+    <h2>Мүмкіндіктер</h2>
+    <p>Text to Video</p>
+    <p>Photo to Video</p>
+    <p>Talking Photo</p>
+    <p>Lip Sync</p>
+</section>
+
+<section id="pricing">
+    <h2>Тарифтер</h2>
+    <p>FREE — 0 ₸</p>
+    <p>MONTHLY PREMIUM — 3000 ₸</p>
+    <p>YEARLY PREMIUM — 30000 ₸</p>
+</section>
+</main>
+
+<footer>
+    © 2026 MEGA AI
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

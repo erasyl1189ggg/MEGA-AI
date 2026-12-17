@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEGA-AI — Қазақша AI Видео Генератор</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">MEGA-AI<span>.</span></a>
+      <nav class="nav">
+        <a href="#top">Басты бет</a>
+        <a href="#create">Видео жасау</a>
+        <a href="#features">Мүмкіндіктер</a>
+        <a href="#pricing">Тарифтер</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>Сенің идеяң.<br />Біздің AI.</h1>
+        <p>Мәтіннен немесе фотодан ерекше видеолар жаса!</p>
+        <div class="hero-actions">
+          <a href="#create" class="btn btn-primary">Видео жасау</a>
+          <span class="status-badge" id="apiStatus">Сервер тексерілуде...</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="create" class="section">
+      <div class="container">
+        <h2>Видео жасау</h2>
+        <form id="videoForm" class="card form-grid">
+          <label class="field full">
+            <span>Видео сипаттамасы (промпт)</span>
+            <textarea
+              id="promptInput"
+              rows="4"
+              placeholder="Видео сипаттамасын жаз (мысалы: Алматы тауларының үстіндегі күн батуы)..."
+              required
+            ></textarea>
+          </label>
+
+          <label class="field">
+            <span>Фото жүктеу (міндетті емес)</span>
+            <input type="file" id="imageInput" accept="image/*" />
+          </label>
+
+          <label class="field">
+            <span>Ұзақтығы</span>
+            <select id="durationSelect">
+              <option value="5" selected>5 секунд</option>
+              <option value="10">10 секунд</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Дауыс тілі</span>
+            <select id="langSelect">
+              <option value="kk" selected>Қазақша</option>
+              <option value="ru">Русский</option>
+              <option value="en">English</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Дауыс</span>
+            <select id="voiceSelect">
+              <option value="female" selected>Әйел</option>
+              <option value="male">Ер</option>
+            </select>
+          </label>
+
+          <div class="field full form-actions">
+            <button type="button" id="enhanceBtn" class="btn btn-secondary">
+              Промпты күшейту (AI)
+            </button>
+            <button type="submit" id="generateBtn" class="btn btn-primary">
+              Видео генерациялау
+            </button>
+          </div>
+        </form>
+
+        <div id="resultBox" class="card result-box hidden">
+          <h3>Нәтиже</h3>
+          <p id="resultSummary"></p>
+          <pre id="resultPrompt" class="prompt-preview"></pre>
+          <p id="resultNote" class="muted"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Мүмкіндіктер</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Text to Video</h3>
+            <p>Қазақша мәтін арқылы көрініс пен сценарий дайындау.</p>
+          </div>
+          <div class="card">
+            <h3>Photo to Video</h3>
+            <p>Суретті таңдап, видео идеясымен байланыстыру.</p>
+          </div>
+          <div class="card">
+            <h3>Talking Photo</h3>
+            <p>Фотодағы кейіпкерге мәтін дайындау.</p>
+          </div>
+          <div class="card">
+            <h3>Lip Sync</h3>
+            <p>Дауыс пен сөз ырғағын үйлестіруге дайындық.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2>Тарифтер</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>FREE — 0 ₸</h3>
+            <p>Бастапқы тегін сынақ мүмкіндігі (Cloudflare Worker Free + AI).</p>
+          </div>
+          <div class="card">
+            <h3>PRO — Жақында</h3>
+            <p>Қазақстандық төлем жүйесі қосылғанда іске қосылады.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
